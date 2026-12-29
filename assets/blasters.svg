@@ -1,0 +1,1500 @@
+<svg xmlns="http://www.w3.org/2000/svg"><symbol id="chill-blaster" viewBox="14.0 14.0 44.0 28.0"><g transform="translate(9.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#e7d133"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#f44a3b"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#fdbf30"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#4bd156"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#e7d133"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="bubble-blaster" viewBox="70.0 14.0 44.0 28.0"><g transform="translate(65.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#80d9ff"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#ace6ff"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#80d9ff"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#ace6ff"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#80d9ff"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-blaster" viewBox="126.0 14.0 44.0 28.0"><g transform="translate(121.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#735999"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#a493bd"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#735999"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#a493bd"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#735999"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="rubber-blaster" viewBox="182.0 14.0 44.0 28.0"><g transform="translate(177.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#ff80bf"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#ffacd6"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#ff80bf"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#ffacd6"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#ff80bf"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="wavy-blaster" viewBox="238.0 14.0 44.0 28.0"><g transform="translate(233.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#33d9bf"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#7ae6d6"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#33d9bf"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#7ae6d6"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#33d9bf"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="mango-blaster" viewBox="294.0 14.0 44.0 28.0"><g transform="translate(289.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#ff9e1a"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#ffc06a"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#ff9e1a"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#ffc06a"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#ff9e1a"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="disco-blaster" viewBox="350.0 14.0 44.0 28.0"><g transform="translate(345.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#ff4099"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#ff83bd"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#ff4099"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#ff83bd"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#ff4099"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="flower-blaster" viewBox="406.0 14.0 44.0 28.0"><g transform="translate(401.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#33d15c"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#7ae195"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#33d15c"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#7ae195"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#33d15c"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="firework-blaster" viewBox="462.0 14.0 44.0 28.0"><g transform="translate(457.00 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#f2383d"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#f77e81"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#f2383d"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#f77e81"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#f2383d"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-blaster" viewBox="522.8 14.0 44.0 28.0"><g transform="translate(517.80 28.00)">
+<g>
+<polygon points="7.00,-7.00 37.00,-7.00 37.00,7.00 7.00,7.00" fill="#170a21"/>
+<polygon points="8.90,-4.50 14.30,-4.50 14.30,4.50 8.90,4.50" fill="#bfd9bf"/>
+<polygon points="14.10,-4.50 19.50,-4.50 19.50,4.50 14.10,4.50" fill="#d6e6d6"/>
+<polygon points="19.30,-4.50 24.70,-4.50 24.70,4.50 19.30,4.50" fill="#bfd9bf"/>
+<polygon points="24.50,-4.50 29.90,-4.50 29.90,4.50 24.50,4.50" fill="#d6e6d6"/>
+<polygon points="29.70,-4.50 35.10,-4.50 35.10,4.50 29.70,4.50" fill="#bfd9bf"/>
+</g>
+<g>
+<polygon points="33.00,0.00 47.00,-12.00 47.00,12.00" fill="#170a21"/>
+<polygon points="36.00,0.00 45.00,-8.50 45.00,8.50" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="chill-twins" viewBox="14.0 67.0 38.4 30.4"><g transform="translate(9.00 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#e7d133"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#f44a3b"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#fdbf30"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#4bd156"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#e7d133"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#e7d133"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#f44a3b"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#fdbf30"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#4bd156"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#e7d133"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="bubble-twins" viewBox="64.4 67.0 38.4 30.4"><g transform="translate(59.40 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#80d9ff"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#ace6ff"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#80d9ff"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#ace6ff"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#80d9ff"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#80d9ff"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#ace6ff"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#80d9ff"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#ace6ff"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#80d9ff"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-twins" viewBox="114.8 67.0 38.4 30.4"><g transform="translate(109.80 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#735999"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#a493bd"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#735999"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#a493bd"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#735999"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#735999"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#a493bd"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#735999"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#a493bd"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#735999"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="rubber-twins" viewBox="165.2 67.0 38.4 30.4"><g transform="translate(160.20 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#ff80bf"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#ffacd6"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#ff80bf"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#ffacd6"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#ff80bf"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#ff80bf"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#ffacd6"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#ff80bf"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#ffacd6"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#ff80bf"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="wavy-twins" viewBox="215.6 67.0 38.4 30.4"><g transform="translate(210.60 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#33d9bf"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#7ae6d6"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#33d9bf"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#7ae6d6"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#33d9bf"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#33d9bf"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#7ae6d6"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#33d9bf"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#7ae6d6"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#33d9bf"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="mango-twins" viewBox="266.0 67.0 38.4 30.4"><g transform="translate(261.00 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#ff9e1a"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#ffc06a"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#ff9e1a"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#ffc06a"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#ff9e1a"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#ff9e1a"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#ffc06a"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#ff9e1a"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#ffc06a"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#ff9e1a"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="disco-twins" viewBox="316.4 67.0 38.4 30.4"><g transform="translate(311.40 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#ff4099"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#ff83bd"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#ff4099"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#ff83bd"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#ff4099"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#ff4099"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#ff83bd"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#ff4099"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#ff83bd"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#ff4099"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="flower-twins" viewBox="366.8 67.0 38.4 30.4"><g transform="translate(361.80 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#33d15c"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#7ae195"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#33d15c"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#7ae195"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#33d15c"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#33d15c"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#7ae195"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#33d15c"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#7ae195"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#33d15c"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="firework-twins" viewBox="417.2 67.0 38.4 30.4"><g transform="translate(412.20 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#f2383d"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#f77e81"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#f2383d"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#f77e81"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#f2383d"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#f2383d"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#f77e81"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#f2383d"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#f77e81"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#f2383d"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-twins" viewBox="472.4 67.0 38.4 30.4"><g transform="translate(467.40 82.20)">
+<g>
+<polygon points="7.00,-11.50 37.00,-11.50 37.00,-0.50 7.00,-0.50" fill="#170a21"/>
+<polygon points="8.90,-9.00 14.30,-9.00 14.30,-3.00 8.90,-3.00" fill="#bfd9bf"/>
+<polygon points="14.10,-9.00 19.50,-9.00 19.50,-3.00 14.10,-3.00" fill="#d6e6d6"/>
+<polygon points="19.30,-9.00 24.70,-9.00 24.70,-3.00 19.30,-3.00" fill="#bfd9bf"/>
+<polygon points="24.50,-9.00 29.90,-9.00 29.90,-3.00 24.50,-3.00" fill="#d6e6d6"/>
+<polygon points="29.70,-9.00 35.10,-9.00 35.10,-3.00 29.70,-3.00" fill="#bfd9bf"/>
+</g>
+<g>
+<polygon points="33.00,-6.00 41.40,-13.20 41.40,1.20" fill="#170a21"/>
+<polygon points="36.00,-6.00 40.20,-11.10 40.20,-0.90" fill="#cdff3d"/>
+</g>
+<g>
+<polygon points="7.00,0.50 37.00,0.50 37.00,11.50 7.00,11.50" fill="#170a21"/>
+<polygon points="8.90,3.00 14.30,3.00 14.30,9.00 8.90,9.00" fill="#bfd9bf"/>
+<polygon points="14.10,3.00 19.50,3.00 19.50,9.00 14.10,9.00" fill="#d6e6d6"/>
+<polygon points="19.30,3.00 24.70,3.00 24.70,9.00 19.30,9.00" fill="#bfd9bf"/>
+<polygon points="24.50,3.00 29.90,3.00 29.90,9.00 24.50,9.00" fill="#d6e6d6"/>
+<polygon points="29.70,3.00 35.10,3.00 35.10,9.00 29.70,9.00" fill="#bfd9bf"/>
+</g>
+<g>
+<polygon points="33.00,6.00 41.40,-1.20 41.40,13.20" fill="#170a21"/>
+<polygon points="36.00,6.00 40.20,0.90 40.20,11.10" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="chill-shaker" viewBox="14.0 122.4 45.5 30.0"><g transform="translate(11.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#e7d133"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#f44a3b"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#fdbf30"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="bubble-shaker" viewBox="71.5 122.4 45.5 30.0"><g transform="translate(68.50 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#80d9ff"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#ace6ff"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#80d9ff"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-shaker" viewBox="129.0 122.4 45.5 30.0"><g transform="translate(126.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#735999"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#a493bd"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#735999"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="rubber-shaker" viewBox="186.5 122.4 45.5 30.0"><g transform="translate(183.50 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#ff80bf"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#ffacd6"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#ff80bf"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="wavy-shaker" viewBox="244.0 122.4 45.5 30.0"><g transform="translate(241.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#33d9bf"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#7ae6d6"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#33d9bf"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="mango-shaker" viewBox="301.5 122.4 45.5 30.0"><g transform="translate(298.50 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#ff9e1a"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#ffc06a"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#ff9e1a"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="disco-shaker" viewBox="359.0 122.4 45.5 30.0"><g transform="translate(356.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#ff4099"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#ff83bd"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#ff4099"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="flower-shaker" viewBox="416.5 122.4 45.5 30.0"><g transform="translate(413.50 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#33d15c"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#7ae195"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#33d15c"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="firework-shaker" viewBox="474.0 122.4 45.5 30.0"><g transform="translate(471.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#f2383d"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#f77e81"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#f2383d"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="smoky-shaker" viewBox="532.0 122.4 45.5 30.0"><g transform="translate(529.00 137.40)">
+<g>
+<polygon points="5.00,-7.50 25.00,-7.50 25.00,7.50 5.00,7.50" fill="#170a21"/>
+<polygon points="6.90,-5.00 12.43,-5.00 12.43,5.00 6.90,5.00" fill="#bfd9bf"/>
+<polygon points="12.23,-5.00 17.77,-5.00 17.77,5.00 12.23,5.00" fill="#d6e6d6"/>
+<polygon points="17.57,-5.00 23.10,-5.00 23.10,5.00 17.57,5.00" fill="#bfd9bf"/>
+</g>
+<g>
+<ellipse cx="32.00" cy="0.00" rx="14.50" ry="13.00" fill="#170a21"/>
+<ellipse cx="32.00" cy="0.00" rx="11.50" ry="10.00" fill="#cdff3d"/>
+<ellipse cx="29.00" cy="-4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="35.00" cy="-2.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="30.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+<ellipse cx="37.00" cy="4.00" rx="1.80" ry="1.80" fill="#170a21"/>
+</g>
+</g></symbol>
+<symbol id="chill-bongo" viewBox="14.0 177.4 49.0 29.0"><g transform="translate(11.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#e7d133"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#e7d133"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#e7d133"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="bubble-bongo" viewBox="75.0 177.4 49.0 29.0"><g transform="translate(72.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#80d9ff"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#80d9ff"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#80d9ff"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-bongo" viewBox="136.0 177.4 49.0 29.0"><g transform="translate(133.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#735999"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#735999"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#735999"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="rubber-bongo" viewBox="197.0 177.4 49.0 29.0"><g transform="translate(194.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#ff80bf"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#ff80bf"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#ff80bf"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="wavy-bongo" viewBox="258.0 177.4 49.0 29.0"><g transform="translate(255.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#33d9bf"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#33d9bf"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#33d9bf"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="mango-bongo" viewBox="319.0 177.4 49.0 29.0"><g transform="translate(316.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#ff9e1a"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#ff9e1a"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#ff9e1a"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="disco-bongo" viewBox="380.0 177.4 49.0 29.0"><g transform="translate(377.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#ff4099"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#ff4099"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#ff4099"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="flower-bongo" viewBox="441.0 177.4 49.0 29.0"><g transform="translate(438.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#33d15c"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#33d15c"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#33d15c"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="firework-bongo" viewBox="502.0 177.4 49.0 29.0"><g transform="translate(499.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#f2383d"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#f2383d"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#f2383d"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-bongo" viewBox="563.0 177.4 49.0 29.0"><g transform="translate(560.50 191.90)">
+<g>
+<ellipse cx="14.00" cy="0.00" rx="9.50" ry="9.50" fill="#170a21"/>
+<ellipse cx="14.00" cy="0.00" rx="7.00" ry="7.00" fill="#bfd9bf"/>
+<ellipse cx="14.00" cy="0.00" rx="4.20" ry="4.20" fill="#cdff3d"/>
+<ellipse cx="25.00" cy="0.00" rx="11.00" ry="11.00" fill="#170a21"/>
+<ellipse cx="25.00" cy="0.00" rx="8.50" ry="8.50" fill="#bfd9bf"/>
+<ellipse cx="25.00" cy="0.00" rx="5.10" ry="5.10" fill="#cdff3d"/>
+<ellipse cx="37.00" cy="0.00" rx="12.50" ry="12.50" fill="#170a21"/>
+<ellipse cx="37.00" cy="0.00" rx="10.00" ry="10.00" fill="#bfd9bf"/>
+<ellipse cx="37.00" cy="0.00" rx="6.00" ry="6.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="chill-minigun" viewBox="14.0 231.4 53.0 25.5"><g transform="translate(15.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#204b34"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#54542c"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#7b8332"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#b5712e"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#eb9432"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#ec373c"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#e7d133"/>
+</g>
+</g></symbol>
+<symbol id="bubble-minigun" viewBox="79.0 231.4 53.0 25.5"><g transform="translate(80.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#4c546a"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#3e5773"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#5688a8"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#87a5bb"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#addaef"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#7dd3f9"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#80d9ff"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-minigun" viewBox="144.0 231.4 53.0 25.5"><g transform="translate(145.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#4a3d57"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#39284e"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#4f3a6a"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#827594"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#a799bb"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#705796"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#735999"/>
+</g>
+</g></symbol>
+<symbol id="rubber-minigun" viewBox="209.0 231.4 53.0 25.5"><g transform="translate(210.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#63435e"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#6d365c"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#a45181"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#b883a3"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#efadcf"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#f97cbb"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#ff80bf"/>
+</g>
+</g></symbol>
+<symbol id="wavy-minigun" viewBox="274.0 231.4 53.0 25.5"><g transform="translate(275.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#3e545e"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#21575c"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#288881"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#6aa5a3"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#86dacf"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#32d3bb"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#33d9bf"/>
+</g>
+</g></symbol>
+<symbol id="mango-minigun" viewBox="339.0 231.4 53.0 25.5"><g transform="translate(340.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#634940"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#6d411e"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#a4641d"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#b88f63"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#efbc7a"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#f99a1a"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#ff9e1a"/>
+</g>
+</g></symbol>
+<symbol id="disco-minigun" viewBox="404.0 231.4 53.0 25.5"><g transform="translate(405.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#633857"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#6d1e4e"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#a42b6a"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#b86b94"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#ef8cbb"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#f93e96"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#ff4099"/>
+</g>
+</g></symbol>
+<symbol id="flower-minigun" viewBox="469.0 231.4 53.0 25.5"><g transform="translate(470.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#3e524c"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#215437"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#288345"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#6aa27d"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#86d69c"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#32cc5a"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#33d15c"/>
+</g>
+</g></symbol>
+<symbol id="firework-minigun" viewBox="534.0 231.4 53.0 25.5"><g transform="translate(535.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#613747"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#681b2c"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#9c2632"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#b36871"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#e8888c"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#ec373c"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#f2383d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-minigun" viewBox="599.0 231.4 53.0 25.5"><g transform="translate(600.50 243.40)">
+<g>
+<polygon points="12.50,-9.50 49.50,-9.50 49.50,9.50 12.50,9.50" fill="#170a21"/>
+<polyline points="16.00,-2.53 47.00,-2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#57545e"/>
+<polyline points="16.00,3.92 47.00,3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#55575c"/>
+<polyline points="16.00,-6.45 47.00,-6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#7d8881"/>
+<polyline points="16.00,6.45 47.00,6.45" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#9fa5a3"/>
+<polyline points="16.00,-3.92 47.00,-3.92" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#cedacf"/>
+<polyline points="16.00,2.53 47.00,2.53" fill="none" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round" stroke="#bbd3bb"/>
+</g>
+<g>
+<polygon points="24.75,-10.00 29.25,-10.00 29.25,10.00 24.75,10.00" fill="#170a21"/>
+<polygon points="25.90,-8.50 28.10,-8.50 28.10,8.50 25.90,8.50" fill="#cdff3d"/>
+<polygon points="39.75,-10.00 44.25,-10.00 44.25,10.00 39.75,10.00" fill="#170a21"/>
+<polygon points="40.90,-8.50 43.10,-8.50 43.10,8.50 40.90,8.50" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="10.50" ry="10.50" fill="#170a21"/>
+<ellipse cx="11.00" cy="1.00" rx="7.80" ry="7.80" fill="#cdff3d"/>
+<ellipse cx="11.00" cy="1.00" rx="3.60" ry="3.60" fill="#bfd9bf"/>
+</g>
+</g></symbol>
+<symbol id="chill-tuba" viewBox="14.0 281.9 48.4 42.4"><g transform="translate(11.00 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#e7d133"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#f44a3b"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#fdbf30"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#4bd156"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="bubble-tuba" viewBox="74.4 281.9 48.4 42.4"><g transform="translate(71.40 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#80d9ff"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#ace6ff"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#80d9ff"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#ace6ff"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-tuba" viewBox="134.8 281.9 48.4 42.4"><g transform="translate(131.80 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#735999"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#a493bd"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#735999"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#a493bd"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="rubber-tuba" viewBox="195.2 281.9 48.4 42.4"><g transform="translate(192.20 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#ff80bf"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#ffacd6"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#ff80bf"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#ffacd6"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="wavy-tuba" viewBox="255.6 281.9 48.4 42.4"><g transform="translate(252.60 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#33d9bf"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#7ae6d6"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#33d9bf"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#7ae6d6"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="mango-tuba" viewBox="316.0 281.9 48.4 42.4"><g transform="translate(313.00 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#ff9e1a"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#ffc06a"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#ff9e1a"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#ffc06a"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="disco-tuba" viewBox="376.4 281.9 48.4 42.4"><g transform="translate(373.40 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#ff4099"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#ff83bd"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#ff4099"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#ff83bd"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="flower-tuba" viewBox="436.8 281.9 48.4 42.4"><g transform="translate(433.80 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#33d15c"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#7ae195"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#33d15c"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#7ae195"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="firework-tuba" viewBox="497.2 281.9 48.4 42.4"><g transform="translate(494.20 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#f2383d"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#f77e81"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#f2383d"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#f77e81"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-tuba" viewBox="557.6 281.9 48.4 42.4"><g transform="translate(554.60 305.10)">
+<g>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="8.00" stroke-linejoin="round" stroke="#170a21"/>
+<polygon points="25.00,5.00 24.93,6.04 24.73,7.07 24.39,8.06 23.93,9.00 23.35,9.87 22.66,10.66 21.87,11.35 21.00,11.93 20.06,12.39 19.07,12.73 18.04,12.93 17.00,13.00 15.96,12.93 14.93,12.73 13.94,12.39 13.00,11.93 12.13,11.35 11.34,10.66 10.65,9.87 10.07,9.00 9.61,8.06 9.27,7.07 9.07,6.04 9.00,5.00 9.07,3.96 9.27,2.93 9.61,1.94 10.07,1.00 10.65,0.13 11.34,-0.66 12.13,-1.35 13.00,-1.93 13.94,-2.39 14.93,-2.73 15.96,-2.93 17.00,-3.00 18.04,-2.93 19.07,-2.73 20.06,-2.39 21.00,-1.93 21.87,-1.35 22.66,-0.66 23.35,0.13 23.93,1.00 24.39,1.94 24.73,2.93 24.93,3.96" fill="none" stroke-width="4.00" stroke-linejoin="round" stroke="#ffd12e"/>
+</g>
+<g>
+<polygon points="5.00,-10.00 31.00,-10.00 31.00,6.00 5.00,6.00" fill="#170a21"/>
+<polygon points="6.90,-7.50 12.60,-7.50 12.60,3.50 6.90,3.50" fill="#bfd9bf"/>
+<polygon points="12.40,-7.50 18.10,-7.50 18.10,3.50 12.40,3.50" fill="#d6e6d6"/>
+<polygon points="17.90,-7.50 23.60,-7.50 23.60,3.50 17.90,3.50" fill="#bfd9bf"/>
+<polygon points="23.40,-7.50 29.10,-7.50 29.10,3.50 23.40,3.50" fill="#d6e6d6"/>
+</g>
+<g>
+<polygon points="27.00,-2.00 49.40,-21.20 49.40,17.20" fill="#170a21"/>
+<polygon points="30.00,-2.00 46.20,-15.60 46.20,11.60" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="chill-trident" viewBox="14.0 349.3 43.1 29.5"><g transform="translate(10.00 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#e7d133"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#f44a3b"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#fdbf30"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#4bd156"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#e7d133"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="bubble-trident" viewBox="69.0 349.3 43.1 29.5"><g transform="translate(65.04 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#80d9ff"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#ace6ff"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#80d9ff"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#ace6ff"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#80d9ff"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-trident" viewBox="124.2 349.3 43.1 29.5"><g transform="translate(120.24 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#735999"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#a493bd"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#735999"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#a493bd"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#735999"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="rubber-trident" viewBox="179.3 349.3 43.1 29.5"><g transform="translate(175.29 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#ff80bf"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#ffacd6"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#ff80bf"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#ffacd6"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#ff80bf"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="wavy-trident" viewBox="234.5 349.3 43.1 29.5"><g transform="translate(230.49 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#33d9bf"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#7ae6d6"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#33d9bf"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#7ae6d6"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#33d9bf"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="mango-trident" viewBox="289.5 349.3 43.1 29.5"><g transform="translate(285.53 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#ff9e1a"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#ffc06a"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#ff9e1a"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#ffc06a"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#ff9e1a"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="disco-trident" viewBox="344.6 349.3 43.1 29.5"><g transform="translate(340.58 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#ff4099"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#ff83bd"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#ff4099"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#ff83bd"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#ff4099"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="flower-trident" viewBox="399.6 349.3 43.1 29.5"><g transform="translate(395.62 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#33d15c"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#7ae195"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#33d15c"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#7ae195"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#33d15c"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="firework-trident" viewBox="454.8 349.3 43.1 29.5"><g transform="translate(450.82 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#f2383d"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#f77e81"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#f2383d"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#f77e81"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#f2383d"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="smoky-trident" viewBox="515.6 349.3 43.1 29.5"><g transform="translate(511.62 364.03)">
+<g>
+<polyline points="18.00,0.00 40.54,-8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,-7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+<polyline points="18.00,0.00 40.54,8.23" fill="none" stroke-width="9.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="18.00,0.00 39.61,7.89" fill="none" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cdff3d"/>
+</g>
+<g>
+<polygon points="6.00,-6.00 38.00,-6.00 38.00,6.00 6.00,6.00" fill="#170a21"/>
+<polygon points="7.90,-3.50 13.70,-3.50 13.70,3.50 7.90,3.50" fill="#bfd9bf"/>
+<polygon points="13.50,-3.50 19.30,-3.50 19.30,3.50 13.50,3.50" fill="#d6e6d6"/>
+<polygon points="19.10,-3.50 24.90,-3.50 24.90,3.50 19.10,3.50" fill="#bfd9bf"/>
+<polygon points="24.70,-3.50 30.50,-3.50 30.50,3.50 24.70,3.50" fill="#d6e6d6"/>
+<polygon points="30.30,-3.50 36.10,-3.50 36.10,3.50 30.30,3.50" fill="#bfd9bf"/>
+<ellipse cx="20.00" cy="0.00" rx="5.00" ry="5.00" fill="#cdff3d"/>
+</g>
+</g></symbol>
+<symbol id="chill-apparatus" viewBox="14.0 403.8 58.7 41.5"><g transform="translate(13.50 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#e7d133"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ebda5c"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#e7d133"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ebda5c"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="bubble-apparatus" viewBox="84.7 403.8 58.7 41.5"><g transform="translate(84.20 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#80d9ff"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#99e0ff"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#80d9ff"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#99e0ff"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="vinyl-apparatus" viewBox="155.4 403.8 58.7 41.5"><g transform="translate(154.90 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#735999"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#8f7aad"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#735999"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#8f7aad"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="rubber-apparatus" viewBox="226.1 403.8 58.7 41.5"><g transform="translate(225.60 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff80bf"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff99cc"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff80bf"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff99cc"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="wavy-apparatus" viewBox="296.8 403.8 58.7 41.5"><g transform="translate(296.30 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#33d9bf"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#5ce0cc"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#33d9bf"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#5ce0cc"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="mango-apparatus" viewBox="367.5 403.8 58.7 41.5"><g transform="translate(367.00 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff9e1a"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ffb147"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff9e1a"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ffb147"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="disco-apparatus" viewBox="438.2 403.8 58.7 41.5"><g transform="translate(437.70 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff4099"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff66ad"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff4099"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#ff66ad"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="flower-apparatus" viewBox="508.9 403.8 58.7 41.5"><g transform="translate(508.40 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#33d15c"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#5cda7c"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#33d15c"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#5cda7c"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="firework-apparatus" viewBox="579.6 403.8 58.7 41.5"><g transform="translate(579.10 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#f2383d"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#f56064"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#f2383d"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#f56064"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol>
+<symbol id="smoky-apparatus" viewBox="650.3 403.8 58.7 41.5"><g transform="translate(649.80 430.76)">
+<g>
+<polygon points="2.50,-12.50 29.50,-12.50 29.50,12.50 2.50,12.50" fill="#170a21"/>
+<polygon points="5.00,-10.00 27.00,-10.00 27.00,10.00 5.00,10.00" fill="#d97a40"/>
+<polygon points="6.50,-10.00 9.50,-10.00 9.50,10.00 6.50,10.00" fill="#8b4e34"/>
+<polygon points="22.50,-10.00 25.50,-10.00 25.50,10.00 22.50,10.00" fill="#8b4e34"/>
+<polyline points="32.00,-8.00 34.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="32.00,-7.00 34.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#bfd9bf"/>
+<polyline points="36.50,-8.00 38.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="36.50,-7.00 38.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cce0cc"/>
+<polyline points="41.00,-8.00 43.00,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="41.00,-7.00 43.00,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#bfd9bf"/>
+<polyline points="45.50,-8.00 47.50,8.00" fill="none" stroke-width="6.00" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<polyline points="45.50,-7.00 47.50,7.00" fill="none" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round" stroke="#cce0cc"/>
+</g>
+<g>
+<polygon points="46.00,0.00 57.20,-9.60 57.20,9.60" fill="#170a21"/>
+<polygon points="49.00,0.00 55.60,-6.80 55.60,6.80" fill="#cdff3d"/>
+</g>
+<g>
+<ellipse cx="16.00" cy="0.00" rx="7.50" ry="7.50" fill="#170a21"/>
+<ellipse cx="16.00" cy="0.00" rx="5.50" ry="5.50" fill="#fff5db"/>
+<polyline points="16.00,0.00 13.34,-3.63" fill="none" stroke-width="1.60" stroke="#f2383d"/>
+<polygon points="13.00,-17.00 19.00,-17.00 19.00,-11.00 13.00,-11.00" fill="#170a21"/>
+<ellipse cx="16.00" cy="-21.64" rx="3.37" ry="3.37" fill="#ffffff" fill-opacity="0.38"/>
+</g>
+</g></symbol></svg>

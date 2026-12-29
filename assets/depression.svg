@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.0 30.0 214.0 232.7"><g transform="translate(-679.00 -661.68)">
+<g>
+<ellipse cx="800.00" cy="887.40" rx="92.00" ry="34.96" fill="#000000" fill-opacity="0.33"/>
+</g>
+<g>
+<ellipse cx="738.00" cy="813.68" rx="43.00" ry="43.00" fill="#170a21"/>
+<ellipse cx="862.00" cy="815.00" rx="43.00" ry="43.00" fill="#170a21"/>
+<ellipse cx="770.00" cy="773.56" rx="49.00" ry="49.00" fill="#170a21"/>
+<ellipse cx="832.00" cy="774.69" rx="47.00" ry="47.00" fill="#170a21"/>
+<ellipse cx="800.00" cy="814.00" rx="65.00" ry="65.00" fill="#170a21"/>
+<ellipse cx="766.00" cy="825.02" rx="41.00" ry="41.00" fill="#170a21"/>
+<ellipse cx="836.00" cy="826.09" rx="41.00" ry="41.00" fill="#170a21"/>
+<ellipse cx="738.00" cy="813.68" rx="38.00" ry="38.00" fill="#546bad"/>
+<ellipse cx="862.00" cy="815.00" rx="38.00" ry="38.00" fill="#546bad"/>
+<ellipse cx="770.00" cy="773.56" rx="44.00" ry="44.00" fill="#546bad"/>
+<ellipse cx="832.00" cy="774.69" rx="42.00" ry="42.00" fill="#546bad"/>
+<ellipse cx="800.00" cy="814.00" rx="60.00" ry="60.00" fill="#546bad"/>
+<ellipse cx="766.00" cy="825.02" rx="36.00" ry="36.00" fill="#546bad"/>
+<ellipse cx="836.00" cy="826.09" rx="36.00" ry="36.00" fill="#546bad"/>
+</g>
+<g>
+<ellipse cx="773.00" cy="798.00" rx="20.50" ry="20.50" fill="#170a21"/>
+<ellipse cx="773.00" cy="798.00" rx="18.00" ry="18.00" fill="#ffffff"/>
+<ellipse cx="776.77" cy="803.29" rx="8.64" ry="8.64" fill="#170a21"/>
+<ellipse cx="827.00" cy="798.00" rx="20.50" ry="20.50" fill="#170a21"/>
+<ellipse cx="827.00" cy="798.00" rx="18.00" ry="18.00" fill="#ffffff"/>
+<ellipse cx="830.77" cy="803.29" rx="8.64" ry="8.64" fill="#170a21"/>
+<ellipse cx="773.00" cy="786.84" rx="21.24" ry="11.88" fill="#546bad"/>
+<polyline points="753.20,795.84 792.80,795.84" fill="none" stroke-width="4.50" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+<ellipse cx="827.00" cy="786.84" rx="21.24" ry="11.88" fill="#546bad"/>
+<polyline points="807.20,795.84 846.80,795.84" fill="none" stroke-width="4.50" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+</g>
+<g>
+<polyline points="781.24,845.00 782.51,843.15 783.97,841.44 785.58,839.88 787.35,838.50 789.25,837.30 791.26,836.31 793.37,835.52 795.54,834.96 797.76,834.61 800.00,834.50 802.24,834.61 804.46,834.96 806.63,835.52 808.74,836.31 810.75,837.30 812.65,838.50 814.42,839.88 816.03,841.44 817.49,843.15 818.76,845.00" fill="none" stroke-width="5.28" stroke-linecap="round" stroke-linejoin="round" stroke="#170a21"/>
+</g>
+<g>
+<polygon points="780.20,737.60 816.20,734.00 794.60,696.20" fill="#170a21"/>
+<polygon points="785.60,734.90 811.16,732.20 795.14,704.30" fill="#ff663d"/>
+<ellipse cx="794.96" cy="699.80" rx="6.12" ry="6.12" fill="#ffd12e"/>
+</g>
+<g>
+<ellipse cx="773.00" cy="828.35" rx="4.86" ry="8.10" fill="#66bfff" fill-opacity="0.75"/>
+<ellipse cx="827.00" cy="828.35" rx="4.86" ry="8.10" fill="#66bfff" fill-opacity="0.75"/>
+</g>
+</g></svg>
