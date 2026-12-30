@@ -8,8 +8,8 @@ ROOT = Path(__file__).parent
 SITE = "https://patternity.dev/rusta-rampage-promo/"
 REPO = "https://github.com/Patternity/rusta-rampage-promo/releases"
 WORDS = json.loads((ROOT / "src/words.json").read_text())
-BIG = "minigun-chill"
-SMALL = ["minigun-bubble", "tuba-firework", "shaker-vinyl", "apparatus-smoky", "trident-disco", "bongo-mango", "shaker-bubble", "twins-flower"]
+BIG = "minigun-wild"
+SMALL = ["minigun-chill", "minigun-bubble", "tuba-firework", "shaker-vinyl", "apparatus-smoky", "trident-disco", "bongo-mango", "shaker-bubble", "twins-flower"]
 
 
 def page(lang):
