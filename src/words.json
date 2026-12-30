@@ -56,7 +56,7 @@
  "d_lead": "Free, under ten megabytes. Unpack and run, nothing to install.",
  "win": "Windows", "win_sub": "64-bit, zip", "linux": "Linux", "linux_sub": "x86-64, tar.gz", "mac": "Mac", "mac_sub": "test build, zip", "all": "All releases on GitHub",
  "d_note": "The Windows build is not signed, so SmartScreen may show a warning. Choose More info, then Run anyway. The game flashes and shakes a lot; V turns on a calmer camera.",
- "d_mac": "The Mac build has not been tried on a real Mac yet, so tell us how it went. macOS 11 or newer, keyboard and mouse only. It is not signed: when macOS refuses, choose Open Anyway in System Settings, Privacy & Security.",
+ "d_mac": "The Mac build is still 0.2.5, where the right button alone is Good Vibes Only and does not walk. It has not been tried on a real Mac yet, so tell us how it went. macOS 11 or newer, keyboard and mouse only. It is not signed: when macOS refuses, choose Open Anyway in System Settings, Privacy & Security.",
  "d_net": "Online play connects the two of you directly, so your friend can learn your IP address. Both need the same version.",
  "foot": "Every picture and every note in the game is made by code, in Rust.", "by": "A Patternity project",
  "ebiks": "The little Rusta and Cargo on this page are Ebiks", "e_sleep": "Send them to sleep", "e_wake": "Wake them up"
@@ -118,7 +118,7 @@
  "d_lead": "Бесплатно, меньше десяти мегабайт. Распакуй и запускай, ставить ничего не нужно.",
  "win": "Windows", "win_sub": "64 бита, zip", "linux": "Linux", "linux_sub": "x86-64, tar.gz", "mac": "Mac", "mac_sub": "тестовая, zip", "all": "Все релизы на GitHub",
  "d_note": "Сборка для Windows не подписана, поэтому SmartScreen может предупредить. Нажми «Подробнее», затем «Выполнить в любом случае». В игре много вспышек и тряски; клавиша V включает спокойную камеру.",
- "d_mac": "Сборку для Mac ещё не проверяли на настоящем Маке, так что расскажи, как пошло. Нужна macOS 11 или новее, пока только клавиатура и мышь. Она не подписана: если macOS откажет, нажми «Всё равно открыть» в настройках, раздел «Конфиденциальность и безопасность».",
+ "d_mac": "Сборка для Mac пока 0.2.5: в ней правая кнопка включает Good Vibes Only, а не ведёт. На настоящем Маке её ещё не проверяли, так что расскажи, как пошло. Нужна macOS 11 или новее, пока только клавиатура и мышь. Она не подписана: если macOS откажет, нажми «Всё равно открыть» в настройках, раздел «Конфиденциальность и безопасность».",
  "d_net": "По сети вы соединяетесь напрямую, поэтому друг может узнать твой IP-адрес. Версия игры нужна одинаковая. Сама игра на английском.",
  "foot": "Каждая картинка и каждая нота в игре сделаны кодом, на Rust.", "by": "Проект Patternity",
  "ebiks": "Маленькие Руста и Карго на этой странице - Ebiks", "e_sleep": "Уложить их спать", "e_wake": "Разбудить"

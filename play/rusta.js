@@ -96,6 +96,9 @@
   // The game stands still on a page that nobody sees, and so does the music.
   document.addEventListener('visibilitychange', () => document.hidden ? sound?.suspend() : sound?.resume());
 
+  // The right button plays. Only on the game, everywhere else the menu stays.
+  document.querySelector('canvas').addEventListener('contextmenu', event => event.preventDefault());
+
   const on_init = () => {
     window.rusta = { ready: performance.now() - started, frames: [] };
     // The game prepares everything inside of its first picture.
