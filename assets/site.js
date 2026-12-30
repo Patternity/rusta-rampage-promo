@@ -1,3 +1,26 @@
+// Every part stands alone: a page out of the cache may be older than this file.
+{
+  const use = document.querySelector('#blaster use');
+  const sprite = use.getAttribute('href').split('#')[0];
+  const picked = kind => document.querySelector(`input[name=${kind}]:checked`);
+  const assemble = () => {
+    const [frame, ammo] = [picked('frame'), picked('ammo')];
+    use.setAttribute('href', `${sprite}#${ammo.value}-${frame.value}`);
+    // Names are English in the game itself too.
+    document.querySelector('#name').textContent = `${ammo.value} ${frame.value}`;
+    document.querySelector('#about').textContent = `${frame.dataset.about} ${ammo.dataset.about}`;
+  };
+  document.querySelector('.bench').addEventListener('change', assemble);
+  document.querySelector('#mix').addEventListener('click', () => {
+    for (const kind of ['frame', 'ammo']) {
+      const all = [...document.querySelectorAll(`input[name=${kind}]:not(:checked)`)];
+      all[Math.floor(Math.random() * all.length)].checked = true;
+    }
+    assemble();
+  });
+  assemble();
+}
+
 {
   // Videos load and play only while they are visible, and never against the
   // wish for less motion.
@@ -34,10 +57,10 @@
 
   // The trailer runs silently and is heard while the mouse is on it. Browsers
   // allow sound only after a click somewhere on the page, so there is a button.
-  {
-    const box = document.querySelector('.trailer');
+  const box = document.querySelector('.trailer');
+  const button = box?.querySelector('.sound');
+  if (button) {
     const v = box.querySelector('video');
-    const button = box.querySelector('.sound');
     // What the visitor does with the controls counts more than the mouse.
     let [over, chosen, stopped, refused, near] = [false, false, false, false, false];
     let [wanted, volume] = [true, v.volume];
@@ -103,24 +126,4 @@
       stopped = false;
     });
   }
-
-  const use = document.querySelector('#blaster use');
-  const sprite = use.getAttribute('href').split('#')[0];
-  const picked = kind => document.querySelector(`input[name=${kind}]:checked`);
-  const assemble = () => {
-    const [frame, ammo] = [picked('frame'), picked('ammo')];
-    use.setAttribute('href', `${sprite}#${ammo.value}-${frame.value}`);
-    // Names are English in the game itself too.
-    document.querySelector('#name').textContent = `${ammo.value} ${frame.value}`;
-    document.querySelector('#about').textContent = `${frame.dataset.about} ${ammo.dataset.about}`;
-  };
-  document.querySelector('.bench').addEventListener('change', assemble);
-  document.querySelector('#mix').addEventListener('click', () => {
-    for (const kind of ['frame', 'ammo']) {
-      const all = [...document.querySelectorAll(`input[name=${kind}]:not(:checked)`)];
-      all[Math.floor(Math.random() * all.length)].checked = true;
-    }
-    assemble();
-  });
-  assemble();
 }
