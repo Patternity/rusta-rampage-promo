@@ -91,7 +91,7 @@ def page(lang):
   <div class="say">
     <h1><img src="{a}logo.svg" alt="Rusta Rampage" width="640" height="268"><span>{w['sub']}</span></h1>
     <p class="lead">{w['lead']}</p>
-    <p class="go"><a class="button" href="#get">{w['get']}</a><a class="button quiet" href="#trailer">{w['watch']}</a></p>
+    <p class="go"><a class="button" href="{up}play/">{w['try']}</a><a class="button" href="#get">{w['get']}</a><a class="button quiet" href="#trailer">{w['watch']}</a></p>
     <p>{w['facts']}</p>
   </div>
   <img class="rusta" src="{a}rusta.svg" alt="">
@@ -175,6 +175,7 @@ def page(lang):
         <a class="button file" href="{REPO}/latest/download/RustaRampage-linux.tar.gz"><b>{w['linux']}</b>{w['linux_sub']}</a>
         <a class="button file" href="{REPO}/download/v0.2.4-mac.1/RustaRampage-macos.zip"><b>{w['mac']}</b>{w['mac_sub']}</a>
       </p>
+      <p><a href="{up}play/">{w['d_try']}</a></p>
       <p><a href="{REPO}">{w['all']}</a></p>
       <p>{w['d_note']}</p>
       <p>{w['d_mac']}</p>
