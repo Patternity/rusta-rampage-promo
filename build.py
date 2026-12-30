@@ -168,8 +168,11 @@ def page(lang):
   </div>
 </section>
 </main>
-<footer><p>{w['foot']}</p><p><a href="https://patternity.dev/">{w['by']}</a></p></footer>
+<footer><p>{w['foot']}</p>
+<p><a href="https://ebiks.day/">{w['ebiks']}</a> <button type="button" class="plain" id="ebiks" data-sleep="{w['e_sleep']}" data-wake="{w['e_wake']}" hidden></button></p>
+<p><a href="https://patternity.dev/">{w['by']}</a></p></footer>
 <script src="{a}site.js"></script>
+<script type="module" src="{a}ebiks.js"></script>
 </body>
 </html>
 """

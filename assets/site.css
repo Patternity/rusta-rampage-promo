@@ -114,3 +114,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;pa
 .violet .more{margin:16px 0 24px}
 .violet .go{margin-bottom:16px}
 .violet img{width:100%;height:auto}
+
+/* Little Rusta and Cargo, see ebiks.js. */
+.leg{transform-box:fill-box;transform-origin:50% 0;animation:step .42s ease-in-out infinite alternate}
+.leg+.leg{animation-direction:alternate-reverse}
+@keyframes step{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+.plain{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:28px}
