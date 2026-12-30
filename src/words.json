@@ -11,7 +11,7 @@
  "b_lead": "Enemies drop them, and they assemble themselves. A minigun full of fireworks is a perfectly normal Tuesday. And once in a while the factory slips up.",
  "play": "Play video", "pause": "Pause video",
  "clips": {
-  "minigun-wild": ["Turbo popcorn choir bubble minigun", "Three factory glitches in one blaster. One in ten thousand comes out like this, and yes, you can keep it."],
+  "minigun-glitch": ["Turbo popcorn choir bubble minigun", "Three factory glitches in one blaster. One in ten thousand comes out like this, and yes, you can keep it."],
   "minigun-chill": ["Chill minigun", "Spins up into a snaking hail of light."],
   "minigun-bubble": ["Bubble minigun", "The same hail, but soap. Better with a friend."],
   "minigun-monday": ["Firework minigun against Monday", "Rockets that turn after their target. Monday is large."],
@@ -64,7 +64,7 @@
  "b_lead": "Падают с врагов и собираются сами. Миниган, стреляющий фейерверками, здесь обычный вторник. А иногда на заводе что-то идёт не так.",
  "play": "Включить видео", "pause": "Остановить видео",
  "clips": {
-  "minigun-wild": ["Turbo popcorn choir bubble minigun", "Три заводских глюка в одном бластере. Такой выходит один на десять тысяч, и да, его можно оставить себе."],
+  "minigun-glitch": ["Turbo popcorn choir bubble minigun", "Три заводских глюка в одном бластере. Такой выходит один на десять тысяч, и да, его можно оставить себе."],
   "minigun-chill": ["Чилловый миниган", "Раскручивается и поливает змеящимся светом."],
   "minigun-bubble": ["Мыльный миниган", "Тот же ливень, но из пузырей. Вдвоём ещё лучше."],
   "minigun-monday": ["Фейерверк-миниган против Понедельника", "Ракеты сами доворачивают на цель. Понедельник большой."],

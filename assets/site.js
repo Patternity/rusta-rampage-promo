@@ -4,7 +4,9 @@
   const words = document.documentElement.lang === 'ru' ? ['Включить видео', 'Остановить видео'] : ['Play video', 'Pause video'];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const start = v => {
-    if (!v.src) v.src = v.dataset.src;
+    // Small screens and careful connections get the small one, if there is one.
+    const small = v.clientWidth < 700 || navigator.connection?.saveData;
+    if (!v.src) v.src = small && v.dataset.small || v.dataset.src;
     v.play().catch(() => {});
   };
   const seen = new IntersectionObserver(list => {

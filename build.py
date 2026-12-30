@@ -8,7 +8,7 @@ ROOT = Path(__file__).parent
 SITE = "https://patternity.dev/rusta-rampage-promo/"
 REPO = "https://github.com/Patternity/rusta-rampage-promo/releases"
 WORDS = json.loads((ROOT / "src/words.json").read_text())
-BIG = "minigun-wild"
+BIG = "minigun-glitch"
 SMALL = ["minigun-chill", "minigun-bubble", "tuba-firework", "shaker-vinyl", "apparatus-smoky", "trident-disco", "bongo-mango", "shaker-bubble", "twins-flower"]
 
 
@@ -18,8 +18,9 @@ def page(lang):
     a = up + "assets/"
 
     def video(name, label):
+        small = f' data-small="{a}video/{name}-small.mp4"' if (ROOT / f"assets/video/{name}-small.mp4").exists() else ""
         return (f'<div class="film"><video muted loop playsinline preload="none" width="960" height="540" poster="{a}video/{name}.jpg" '
-                f'data-src="{a}video/{name}.mp4" aria-label="{e(label)}"></video>'
+                f'data-src="{a}video/{name}.mp4"{small} aria-label="{e(label)}"></video>'
                 f'<button type="button" class="toggle" aria-label="{w["play"]}"></button></div>')
 
     def clip(name, tag="li"):
