@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@patternity/micromascot": "https://github.com/Patternity/MicroMascot/releases/download/v0.3.0/patternity-micromascot-0.3.0.tgz"
+  }
+}

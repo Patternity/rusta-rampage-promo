@@ -1,3 +1,4 @@
+import { openAttribution } from './attribution.js';
 import { resolveHabitat, unchanged } from './geometry.js';
 import { renderEvent } from './motion.js';
 const DEFAULT_EXIT_ON = ['pointer', 'geometry', 'scroll', 'cancelled'];
@@ -18,6 +19,8 @@ export class MascotEngine {
     follow;
     exitOn;
     maxExitDuration;
+    attribution;
+    closeMenu;
     running = false;
     paused = false;
     destroyed = false;
@@ -43,12 +46,16 @@ export class MascotEngine {
             (options.layerIndex !== undefined && !Number.isSafeInteger(options.layerIndex)) ||
             (options.scroll !== undefined && options.scroll !== 'cancel' && options.scroll !== 'follow') ||
             (options.exitOn !== undefined && (!Array.isArray(options.exitOn) || options.exitOn.some(reason => typeof reason !== 'string'))) ||
+            (options.attribution !== undefined && typeof options.attribution !== 'boolean' &&
+                (typeof options.attribution !== 'object' || options.attribution === null ||
+                    (options.attribution.label !== undefined && (typeof options.attribution.label !== 'string' || !options.attribution.label.trim())))) ||
             !Number.isFinite(this.maxExitDuration) || this.maxExitDuration < 0 || this.maxExitDuration > 2147483647) {
             throw new RangeError('Invalid MicroMascot options');
         }
         this.interval = [min, max];
         this.random = options.random ?? Math.random;
         this.follow = options.scroll === 'follow';
+        this.attribution = options.attribution === true ? {} : options.attribution || undefined;
         this.exitOn = new Set(options.exitOn ?? DEFAULT_EXIT_ON);
     }
     get state() {
@@ -99,6 +106,7 @@ export class MascotEngine {
         this.running = false;
         this.paused = false;
         this.clearTimer();
+        this.closeMenu?.();
         this.cancelAll('stopped');
         this.detach();
     }
@@ -107,6 +115,7 @@ export class MascotEngine {
             return;
         this.paused = true;
         this.clearTimer();
+        this.closeMenu?.();
         this.cancelAll('paused');
         this.detach();
     }
@@ -208,7 +217,7 @@ export class MascotEngine {
         return result;
     }
     execute(candidate) {
-        const { bounds, size, mascot, selection, behavior } = candidate;
+        const { bounds, size, mascot, habitat, selection, behavior } = candidate;
         const controller = new AbortController();
         let resolve;
         const finished = new Promise(done => { resolve = done; });
@@ -216,6 +225,7 @@ export class MascotEngine {
         const rendering = renderEvent(this.document, bounds, size, mascot, selection, controller.signal, {
             layerIndex: this.options.layerIndex ?? 2,
             follow: this.follow,
+            fade: (habitat.ends ?? (habitat.type === 'horizontal-path' || habitat.type === 'heading' ? 'fade' : 'clip')) === 'fade',
             exit: async (name) => {
                 if (event.exiting)
                     return;
@@ -369,7 +379,9 @@ export class MascotEngine {
         view.addEventListener('resize', this.revalidate);
         view.visualViewport?.addEventListener('resize', this.revalidate);
         view.visualViewport?.addEventListener('scroll', this.scrolled, { passive: true });
-        if (this.pointerRadius) {
+        if (this.attribution)
+            document.addEventListener('contextmenu', this.menuRequested);
+        if (this.pointerRadius || this.attribution) {
             view.addEventListener('pointermove', this.pointerMoved, { passive: true });
             view.addEventListener('pointerout', this.pointerLeft);
         }
@@ -385,7 +397,8 @@ export class MascotEngine {
         view.removeEventListener('resize', this.revalidate);
         view.visualViewport?.removeEventListener('resize', this.revalidate);
         view.visualViewport?.removeEventListener('scroll', this.scrolled);
-        if (this.pointerRadius) {
+        document.removeEventListener('contextmenu', this.menuRequested);
+        if (this.pointerRadius || this.attribution) {
             view.removeEventListener('pointermove', this.pointerMoved);
             view.removeEventListener('pointerout', this.pointerLeft);
         }
@@ -471,7 +484,10 @@ export class MascotEngine {
         this.mutations = undefined;
     }
     isNear(bounds, habitat) {
-        if (!this.pointer || habitat.onPointerNear === 'ignore')
+        // With attribution, guests stay near
+        // unless their habitat says to clear.
+        if (!this.pointer || !this.pointerRadius || habitat.onPointerNear === 'ignore' ||
+            (this.attribution && habitat.onPointerNear !== 'cancel'))
             return false;
         const dx = Math.max(bounds.left - this.pointer.x, this.pointer.x - bounds.left - bounds.width, 0);
         const dy = Math.max(bounds.top - this.pointer.y, this.pointer.y - bounds.top - bounds.height, 0);
@@ -485,11 +501,33 @@ export class MascotEngine {
             if (!active.exiting && this.isNear(active.rendering.currentBounds(), active.candidate.habitat)) {
                 active.finish({ status: 'cancelled', reason: 'pointer' });
             }
+            else if (this.attribution && !active.exiting) {
+                active.rendering.hold(active.rendering.contains(this.pointer));
+            }
         }
     };
     pointerLeft = (event) => {
-        if (!event.relatedTarget)
-            this.pointer = undefined;
+        if (event.relatedTarget)
+            return;
+        this.pointer = undefined;
+        if (this.attribution)
+            for (const active of this.active)
+                active.rendering.hold(false);
+    };
+    // The browser’s own menu stays, except
+    // right where a guest has paused or stepped.
+    // A page with its own menu has first say,
+    // and Shift will show the browser’s anyway.
+    menuRequested = (event) => {
+        const touch = event.pointerType === 'touch';
+        if (event.defaultPrevented || event.shiftKey || (event.button !== 2 && !touch))
+            return;
+        const point = { x: event.clientX, y: event.clientY };
+        if (![...this.active].some(active => !active.exiting && active.rendering.contains(point) && active.rendering.onTop(point)))
+            return;
+        event.preventDefault();
+        this.closeMenu?.();
+        this.closeMenu = openAttribution(this.document, point.x, point.y, this.attribution?.label);
     };
     report(error) {
         try {

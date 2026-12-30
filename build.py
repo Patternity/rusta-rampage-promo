@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds index.html (English) and ru/index.html (Russian) from src/."""
 import json
+import re
 from html import escape as e
 from pathlib import Path
 
@@ -178,6 +179,23 @@ def page(lang):
 """
 
 
+def engine():
+    """Puts the installed MicroMascot Engine where browsers find it."""
+    package = ROOT / "node_modules/@patternity/micromascot"
+    if not package.exists():
+        return print("no node_modules, the engine in assets/ stays as it is")
+    out = ROOT / "assets/micromascot"
+    out.mkdir(exist_ok=True)
+    for old in out.glob("*.js"):
+        old.unlink()
+    for file in (package / "dist").glob("*.js"):
+        # Without the maps, they are not published here.
+        (out / file.name).write_text(re.sub(r"//# sourceMappingURL=.*", "", file.read_text()))
+    (out / "LICENSE").write_text((package / "LICENSE").read_text())
+    print("MicroMascot Engine", json.loads((package / "package.json").read_text())["version"])
+
+
+engine()
 for lang, path in (("en", ROOT / "index.html"), ("ru", ROOT / "ru/index.html")):
     path.parent.mkdir(exist_ok=True)
     path.write_text(page(lang))

@@ -8,4 +8,5 @@ Russian. Downloads are in [Releases](https://github.com/Patternity/rusta-rampage
 and Rubik, SIL Open Font License, see `assets/fonts/`.
 
 Little Rusta and Cargo walk around the page: `assets/ebiks.js`, on the MicroMascot
-Engine 0.2.1 in `assets/micromascot/` (MIT, https://github.com/Patternity/MicroMascot).
+Engine (MIT, https://github.com/Patternity/MicroMascot). `npm install` gets it, and
+`build.py` copies it to `assets/micromascot/`, which is what the page uses.
