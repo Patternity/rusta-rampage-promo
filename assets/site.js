@@ -32,6 +32,78 @@
     seen.observe(v);
   }
 
+  // The trailer runs silently and is heard while the mouse is on it. Browsers
+  // allow sound only after a click somewhere on the page, so there is a button.
+  {
+    const box = document.querySelector('.trailer');
+    const v = box.querySelector('video');
+    const button = box.querySelector('.sound');
+    // What the visitor does with the controls counts more than the mouse.
+    let [over, chosen, stopped, refused, near] = [false, false, false, false, false];
+    let [wanted, volume] = [true, v.volume];
+    const quiet = muted => {
+      wanted = v.muted = muted;
+    };
+    const hint = () => { button.hidden = !v.muted || chosen; };
+    const run = () => v.play().catch(() => {});
+    const loud = async () => {
+      quiet(false);
+      try {
+        await v.play();
+      } catch (e) {
+        // Refused: go on without sound. Leaving in the meantime is no refusal.
+        if (e.name === 'NotAllowedError') {
+          refused = true;
+          quiet(true);
+          run();
+        }
+      }
+      hint();
+    };
+    quiet(true);
+    if (!calm) hint();
+    new IntersectionObserver(([{ isIntersecting }]) => {
+      near = isIntersecting;
+      if (!near) v.pause();
+      else if (!stopped && (!calm || v.currentTime)) run();
+    }, { threshold: 0.35 }).observe(v);
+    box.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'mouse') return;
+      over = true;
+      if (!chosen && !stopped && !refused && !calm) loud();
+    });
+    box.addEventListener('pointerleave', e => {
+      if (e.pointerType !== 'mouse') return;
+      over = false;
+      if (!chosen) quiet(true);
+      hint();
+    });
+    // The first click anywhere may give the permission.
+    document.addEventListener('pointerup', () => { refused = false; }, true);
+    // Still silent under the mouse means that sound was refused: then the first
+    // click asks for it and is no pause. The controls at the bottom stay theirs.
+    v.addEventListener('click', e => {
+      if (!over || !v.muted || chosen || stopped || calm || e.offsetY > v.clientHeight - 80) return;
+      e.preventDefault();
+      loud();
+    });
+    button.addEventListener('click', () => {
+      [chosen, stopped] = [true, false];
+      loud();
+    });
+    v.addEventListener('volumechange', () => {
+      if (v.muted !== wanted || v.volume !== volume) chosen = true;
+      volume = v.volume;
+      hint();
+    });
+    v.addEventListener('pause', () => { if (near && !document.hidden) stopped = true; });
+    v.addEventListener('play', () => {
+      // Whoever starts it by hand wants to hear it.
+      if (stopped && over && !chosen && !refused) loud();
+      stopped = false;
+    });
+  }
+
   const use = document.querySelector('#blaster use');
   const sprite = use.getAttribute('href').split('#')[0];
   const picked = kind => document.querySelector(`input[name=${kind}]:checked`);

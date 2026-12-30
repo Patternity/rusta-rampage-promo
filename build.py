@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds index.html (English) and ru/index.html (Russian) from src/."""
+import hashlib
 import json
 import re
 from html import escape as e
@@ -11,6 +12,11 @@ REPO = "https://github.com/Patternity/rusta-rampage-promo/releases"
 WORDS = json.loads((ROOT / "src/words.json").read_text())
 BIG = "minigun-glitch"
 SMALL = ["minigun-chill", "minigun-bubble", "tuba-firework", "shaker-vinyl", "apparatus-smoky", "trident-disco", "bongo-mango", "shaker-bubble", "twins-flower"]
+
+
+def fresh(name):
+    """The path of a file with its fingerprint, so that nobody gets an old one."""
+    return f"{name}?{hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:8]}"
 
 
 def page(lang):
@@ -70,7 +76,7 @@ def page(lang):
 <meta name="twitter:image" content="{SITE}assets/og2-{lang}.jpg">
 <meta name="theme-color" content="#170a21">
 <link rel="icon" href="{a}hat.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{a}site.css">
+<link rel="stylesheet" href="{a}{fresh('site.css')}">
 </head>
 <body>
 <a class="skip" href="#main">{w['skip']}</a>
@@ -92,7 +98,8 @@ def page(lang):
 </section>
 
 <section class="band violet" id="trailer">
-  <video controls playsinline preload="none" width="1920" height="1080" poster="{a}video/trailer.jpg" src="{a}video/trailer.mp4" aria-label="{w['t_label']}"></video>
+  <div class="trailer"><video controls loop playsinline preload="none" width="1920" height="1080" poster="{a}video/trailer.jpg" src="{a}video/trailer.mp4" aria-label="{w['t_label']}"></video>
+  <button type="button" class="button sound" hidden>{w['t_sound']}</button></div>
 </section>
 
 <section class="band ink" id="blasters">
@@ -184,7 +191,7 @@ def page(lang):
 <footer><p>{w['foot']}</p>
 <p><a href="https://ebiks.day/">{w['ebiks']}</a> <button type="button" class="plain" id="ebiks" data-sleep="{w['e_sleep']}" data-wake="{w['e_wake']}" hidden></button></p>
 <p><a href="https://patternity.dev/">{w['by']}</a></p></footer>
-<script src="{a}site.js"></script>
+<script src="{a}{fresh('site.js')}"></script>
 <script type="module" src="{a}ebiks.js"></script>
 </body>
 </html>
