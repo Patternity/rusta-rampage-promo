@@ -154,7 +154,7 @@ def page(lang):
       <p class="go">
         <a class="button file" href="{REPO}/latest/download/RustaRampage-windows.zip"><b>{w['win']}</b>{w['win_sub']}</a>
         <a class="button file" href="{REPO}/latest/download/RustaRampage-linux.tar.gz"><b>{w['linux']}</b>{w['linux_sub']}</a>
-        <a class="button file" href="{REPO}/download/v0.2.3-mac.1/RustaRampage-macos.zip"><b>{w['mac']}</b>{w['mac_sub']}</a>
+        <a class="button file" href="{REPO}/download/v0.2.4-mac.1/RustaRampage-macos.zip"><b>{w['mac']}</b>{w['mac_sub']}</a>
       </p>
       <p><a href="{REPO}">{w['all']}</a></p>
       <p>{w['d_note']}</p>
