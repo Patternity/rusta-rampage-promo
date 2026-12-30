@@ -85,10 +85,14 @@ def page(lang):
   <div class="say">
     <h1><img src="{a}logo.svg" alt="Rusta Rampage" width="640" height="268"><span>{w['sub']}</span></h1>
     <p class="lead">{w['lead']}</p>
-    <p class="go"><a class="button" href="#get">{w['get']}</a><a class="button quiet" href="#blasters">{w['watch']}</a></p>
+    <p class="go"><a class="button" href="#get">{w['get']}</a><a class="button quiet" href="#trailer">{w['watch']}</a></p>
     <p>{w['facts']}</p>
   </div>
   <img class="rusta" src="{a}rusta.svg" alt="">
+</section>
+
+<section class="band violet" id="trailer">
+  <video controls playsinline preload="none" width="1920" height="1080" poster="{a}video/trailer.jpg" src="{a}video/trailer.mp4" aria-label="{w['t_label']}"></video>
 </section>
 
 <section class="band ink" id="blasters">
@@ -133,6 +137,14 @@ def page(lang):
   <div class="split wide">
     {video('room', w['r_title'])}
     <div><h2>{w['r_title']}</h2><p class="lead">{w['r_lead']}</p></div>
+  </div>
+</section>
+
+<section class="band gold" id="radio">
+  <div class="split">
+    <div><h2>{w['f_title']}</h2><p class="lead">{w['f_lead']}</p>
+      <p class="more">{w['f_how']}</p></div>
+    <img class="receiver" src="{a}radio.svg" alt="{w['f_alt']}" loading="lazy">
   </div>
 </section>
 

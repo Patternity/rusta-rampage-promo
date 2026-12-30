@@ -120,3 +120,5 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;pa
 .leg+.leg{animation-direction:alternate-reverse}
 @keyframes step{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
 .plain{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:28px}
+.receiver{width:min(100%,420px);margin:auto}
+#trailer video{max-width:1200px;margin:auto;border-radius:18px;background:var(--ink)}
