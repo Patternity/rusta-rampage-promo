@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Rusta Rampage: play the demo</title>
-<meta name="description" content="Bad vibes must die. Three waves, one boss and a room full of things, right in the browser.">
+<meta name="description" content="Bad vibes must chill. Three waves, one boss and a room full of things, right in the browser.">
 <link rel="canonical" href="https://patternity.dev/rusta-rampage-promo/play/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rusta Rampage: play the demo">
-<meta property="og:description" content="Bad vibes must die. Three waves, one boss and a room full of things, right in the browser.">
+<meta property="og:description" content="Bad vibes must chill. Three waves, one boss and a room full of things, right in the browser.">
 <meta property="og:url" content="https://patternity.dev/rusta-rampage-promo/play/">
-<meta property="og:image" content="https://patternity.dev/rusta-rampage-promo/assets/og2-en.jpg">
+<meta property="og:image" content="https://patternity.dev/rusta-rampage-promo/assets/og3-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#170a21">
 <link rel="icon" href="logo.svg">
@@ -38,8 +38,8 @@ canvas{position:absolute;inset:0;width:100%;height:100%;outline:none;cursor:none
   <p id="note">Tuning the bass...</p>
   <div class="ways" hidden><button type="button" id="anyway">Try it anyway</button><a href="https://patternity.dev/rusta-rampage-promo/">To the game's page</a></div>
 </div>
-<script src="gl.js?f2d0438d"></script>
-<script src="rusta.js?f2d0438d"></script>
+<script src="gl.js?deca1596"></script>
+<script src="rusta.js?deca1596"></script>
 <script>
 {
   const [note, bars, ways, anyway] = ['#note', '.bars', '.ways', '#anyway'].map(s => document.querySelector(s));
@@ -49,7 +49,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;outline:none;cursor:none
   };
   const go = () => {
     [bars.hidden, ways.hidden, note.textContent] = [false, true, 'Tuning the bass...'];
-    load('rusta-rampage.wasm?f2d0438d');
+    load('rusta-rampage.wasm?deca1596');
   };
   addEventListener('error', () => stop('Something went wrong. The full game runs without a browser.', false));
   addEventListener('unhandledrejection', () => stop('Something went wrong. The full game runs without a browser.', false));
