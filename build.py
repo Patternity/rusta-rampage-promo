@@ -65,7 +65,7 @@ def page(lang):
 <meta property="og:site_name" content="Rusta Rampage">
 <meta property="og:locale" content="{'en_US' if lang == 'en' else 'ru_RU'}">
 <meta property="og:locale:alternate" content="{'ru_RU' if lang == 'en' else 'en_US'}">
-<meta property="og:image" content="{SITE}assets/og2-{lang}.jpg">
+<meta property="og:image" content="{SITE}assets/og3-{lang}.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="Rusta Rampage. {w['sub']}">
 <meta property="og:image:width" content="1200">
@@ -73,7 +73,7 @@ def page(lang):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{w['title']}">
 <meta name="twitter:description" content="{w['description']}">
-<meta name="twitter:image" content="{SITE}assets/og2-{lang}.jpg">
+<meta name="twitter:image" content="{SITE}assets/og3-{lang}.jpg">
 <meta name="theme-color" content="#170a21">
 <link rel="icon" href="{a}hat.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{a}{fresh('site.css')}">
