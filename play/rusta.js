@@ -11,6 +11,10 @@
   const register = [];
   const register_plugin = imports => {
     register.forEach(more => more(imports));
+    if (thumbs.on) {
+      // Small screens have many dots. More than two for each unit cost a lot and nobody sees them.
+      window.dpi_scale = imports.env.dpi_scale = () => Math.min(devicePixelRatio || 1, 2);
+    }
     imports.env.rusta_random = (to, count) => {
       // Not into the memory directly, some browsers refuse that.
       const bytes = new Uint8Array(count);
@@ -66,8 +70,14 @@
         for (let i = 0; i < 16; i++) values[place * 20 + i] = pad.buttons[i]?.value ?? 0;
         for (let i = 0; i < 4; i++) values[place * 20 + 16 + i] = pad.axes[i] ?? 0;
       });
+      if (!there && thumbs.on) {
+        thumbs.read(values.subarray(0, 20));
+        there = 1;
+      }
       return there;
     },
+    rusta_touch: () => thumbs.on,
+    rusta_scene: (...now) => thumbs.scene(...now),
     rusta_rumble: (place, power, ms) => {
       pads()[place]?.vibrationActuator?.playEffect?.('dual-rumble', { duration: ms, strongMagnitude: power, weakMagnitude: power }).catch(() => {});
     },
@@ -76,7 +86,8 @@
   // Browsers allow sound only after a touch, a click or a key.
   let sound;
   const listen = () => {
-    if (sound) return sound.state === 'suspended' && sound.resume();
+    // Phones also interrupt it, for a call.
+    if (sound) return sound.state !== 'running' && sound.resume();
     if (!window.wasm_exports?.rusta_sound) return;
     sound = new AudioContext({ sampleRate: 44100 });
     const speaker = sound.createScriptProcessor(2048, 0, 2);
@@ -92,7 +103,7 @@
     };
     speaker.connect(sound.destination);
   };
-  for (const what of ['pointerdown', 'keydown']) addEventListener(what, listen, true);
+  for (const what of ['pointerdown', 'pointerup', 'touchend', 'keydown']) addEventListener(what, listen, true);
   // The game stands still on a page that nobody sees, and so does the music.
   document.addEventListener('visibilitychange', () => document.hidden ? sound?.suspend() : sound?.resume());
 
